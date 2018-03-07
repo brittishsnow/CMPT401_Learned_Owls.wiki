@@ -1,1 +1,1 @@
-Welcome to the CMPT401_Learned_Owls wiki!
+Welcome to the Learned Owls Wiki!
